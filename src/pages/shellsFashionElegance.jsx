@@ -116,7 +116,7 @@ const ShellsFashion = () => {
     const items = cart.map(item => `${item.name} (x${item.quantity}) - MZN ${(item.price * item.quantity).toLocaleString()}`).join('\n');
     const total = `Total: MZN ${cartTotal.toLocaleString()}`;
     const message = `Olá! Gostaria de comprar:\n\n${items}\n\n${total}`;
-    window.open(`https://wa.me/258879992762?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/258846032714?text=${encodeURIComponent(message)}`, '_blank');
     setCart([]);
   };
 
@@ -339,7 +339,7 @@ const ShellsFashion = () => {
       <header className="header-premium">
         <div className="header-wrapper">
           <div className="logo-section" onClick={() => { setCurrentPage('home'); setSearchTerm(''); setSelectedCategory('Todos'); }}>
-            <h1 className="logo-text">✨ Shells Fashion</h1>
+            <h1 className="logo-text">✨ FAIRA AROMA FASHION</h1>
             <p className="logo-subtitle">Elegance & Femininity</p>
           </div>
 
@@ -359,10 +359,10 @@ const ShellsFashion = () => {
           </nav>
 
           <div className="contact-info">
-            <a href="tel:+258847052762" className="contact-badge" title="Ligar">
+            <a href="tel:+258874723523" className="contact-badge" title="Ligar">
               <span className="badge-icon">📞</span>
             </a>
-            <a href="https://wa.me/258879992762" className="contact-badge whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+            <a href="https://wa.me/258846032714" className="contact-badge whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">
               <span className="badge-icon">💬</span>
             </a>
           </div>
@@ -375,9 +375,9 @@ const ShellsFashion = () => {
           {/* HERO SECTION */}
           <section className="hero-section">
             <div className="hero-content">
-              <h2 className="hero-title">Descubra Elegância e Estilo</h2>
+              <h2 className="hero-title">Faira Aroma Fashion transforma seu estilo e realiza a sua beleza </h2>
               <p className="hero-subtitle">Coleção premium de moda para mulheres sofisticadas</p>
-              <p className="hero-location">📍 Maputo - KHONGOLOTE | 🌟 Frete Grátis</p>
+              <p className="hero-location">📍 Maputo - NDLAVELA | 🌟 Frete Grátis</p>
             </div>
             <div className="hero-animation">
               <div className="float-box"></div>
@@ -398,7 +398,7 @@ const ShellsFashion = () => {
                 />
               </div>
               <div className="filter-buttons">
-                {categories.map(cat => (
+                {categories.map(cat => ( 
                   <button
                     key={cat}
                     className={`filter-btn ${selectedCategory === cat ? 'active' : ''}`}
@@ -451,13 +451,13 @@ const ShellsFashion = () => {
             <div className="footer-content">
               <div className="footer-col">
                 <h4>📞 Contactos</h4>
-                <p>Tel: +258 847052762</p>
-                <p>WhatsApp: +258 879992762</p>
-                <p>📍 Maputo - KHONGOLOTE</p>
+                <p>Tel: +258 874723523</p>
+                <p>WhatsApp: +258 846032714</p>
+                <p>📍 Maputo - NDLAVELA</p>
               </div>
               <div className="footer-col">
                 <h4>ℹ️ Sobre</h4>
-                <p>Shells Fashion Elegance - Sua boutique online premium de moda e estilo.</p>
+                <p>Faira Aroma Fashion  - Sua boutique online premium de moda e estilo.</p>
               </div>
               <div className="footer-col">
                 <h4>🌐 Redes Sociais</h4>
@@ -465,7 +465,7 @@ const ShellsFashion = () => {
               </div>
             </div>
             <div className="footer-bottom">
-              <p>&copy; 2024 Shells Fashion Elegance. Todos os direitos reservados.</p>
+              <p>&copy; 2024 Faira Aroma Fashion. Todos os direitos reservados.</p>
             </div>
           </footer>
         </div>
@@ -548,7 +548,7 @@ const ShellsFashion = () => {
                 />
               </div>
               <div className="profile-info">
-                <h2 className="profile-name">Shells Fashion Elegance</h2>
+                <h2 className="profile-name">Faira Aroma Fashion</h2>
                 <p className="profile-role">👑 Boutique Premium de Moda</p>
               </div>
             </div>
@@ -556,18 +556,18 @@ const ShellsFashion = () => {
             <div className="profile-details">
               <div className="detail-section">
                 <h3>📍 Localização</h3>
-                <p>Maputo - KHONGOLOTE, Moçambique</p>
+                <p>Maputo - NDLAVELA, Moçambique</p>
               </div>
 
               <div className="detail-section">
                 <h3>📞 Contactos</h3>
-                <p>☎️ Tel: +258 847052762</p>
-                <p>💬 WhatsApp: +258 879992762</p>
+                <p>☎️ Tel: +258 874723523</p>
+                <p>💬 WhatsApp: +258 846032714</p>
               </div>
 
               <div className="detail-section">
                 <h3>ℹ️ Sobre a Loja</h3>
-                <p>Bem-vinda à Shells Fashion Elegance, sua boutique online premium dedicada a mulheres sofisticadas que buscam elegância, qualidade e estilo único. Oferecemos coleções exclusivas de roupas, acessórios e calçados premium.</p>
+                <p>Bem-vinda à Faira Aroma Fashion, sua boutique online premium dedicada a mulheres sofisticadas que buscam elegância, qualidade e estilo único. Oferecemos coleções exclusivas de roupas, acessórios e calçados premium.</p>
               </div>
 
               <div className="detail-section">
@@ -734,6 +734,7 @@ const ShellsFashion = () => {
                       <option value="Vestuário">Vestuário</option>
                       <option value="Acessórios">Acessórios</option>
                       <option value="Calçados">Calçados</option>
+                      <option value="Calçados">Cabelos</option>
                     </select>
                   </div>
 
@@ -809,6 +810,7 @@ const ShellsFashion = () => {
                           <option value="Vestuário">Vestuário</option>
                           <option value="Acessórios">Acessórios</option>
                           <option value="Calçados">Calçados</option>
+                          <option value="Calçados">Cabelos</option>
                         </select>
                       </div>
                       <div className="form-group">
